@@ -1,3 +1,2 @@
 # B-Fit
-Exercise app
 This project is a Python-based exercise application designed to help users plan, track, and analyze their fitness routines. It provides features such as exercise logging, calorie counting, and a built-in timer that supports timed exercises with laps and multiple sessions. Built with object-oriented principles and an interactive GUI using Tkinter and PySimpleGUI, the application ensures smooth functionality and ease of use. Additional support from the PIL and time modules enhances image handling and accurate time tracking, creating a comprehensive and user-friendly fitness management tool.
